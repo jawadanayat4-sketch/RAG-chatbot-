@@ -1,0 +1,2 @@
+Python Environments
+A virtual environment is an isolated Python environment for a project. It keeps project dependencies separate from other projects and the system Python installation. The environment is commonly created with python -m venv .venv and activated before packages are installed. A requirements file records package dependencies so another developer can reproduce the setup.

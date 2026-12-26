@@ -1,0 +1,2 @@
+Test Automation and Coverage
+Automated tests execute checks repeatedly with less manual effort. A test suite should be deterministic, isolated, readable, and repeatable. A fake dependency replaces a real service with a controlled test object. A fake embedder can return fixed vectors, and a fake language model can return a fixed answer. Code coverage measures which parts of code were executed during tests; high coverage alone does not prove that assertions are meaningful.

@@ -1,0 +1,2 @@
+Version Control with Git
+Version control records changes to project files over time. Git is a distributed version control system. A repository stores project history. A commit records a set of changes with a message. Branches support parallel work, and merging combines changes. A remote repository such as GitHub can host a shared copy of the project and support collaboration and review.

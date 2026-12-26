@@ -1,0 +1,2 @@
+Text Embeddings and Similarity
+An embedding represents text as a numeric vector. Semantically similar text can have vectors that are close in the embedding space. Cosine similarity compares the direction of two vectors and is commonly used for text retrieval. It is calculated as the dot product divided by the product of vector magnitudes. If either vector is all zeros, this project defines the similarity as 0.0.

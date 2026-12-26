@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What is software engineering?",
+    "answerable": true,
+    "source": "01_software_engineering.txt"
+  },
+  {
+    "question": "What is the purpose of requirements analysis?",
+    "answerable": true,
+    "source": "02_requirements.txt"
+  },
+  {
+    "question": "What is unit testing?",
+    "answerable": true,
+    "source": "03_software_testing.txt"
+  },
+  {
+    "question": "What is regression testing?",
+    "answerable": true,
+    "source": "03_software_testing.txt"
+  },
+  {
+    "question": "What does code coverage measure?",
+    "answerable": true,
+    "source": "04_test_automation.txt"
+  },
+  {
+    "question": "What is mutation testing?",
+    "answerable": true,
+    "source": "05_mutation_testing.txt"
+  },
+  {
+    "question": "What is a Python virtual environment?",
+    "answerable": true,
+    "source": "06_python_environment.txt"
+  },
+  {
+    "question": "What is cosine similarity used for?",
+    "answerable": true,
+    "source": "07_embeddings.txt"
+  },
+  {
+    "question": "What is retrieval-augmented generation?",
+    "answerable": true,
+    "source": "08_rag.txt"
+  },
+  {
+    "question": "What is Git used for?",
+    "answerable": true,
+    "source": "09_version_control.txt"
+  },
+  {
+    "question": "What is continuous integration?",
+    "answerable": true,
+    "source": "10_devops.txt"
+  },
+  {
+    "question": "Why are fake dependencies useful in tests?",
+    "answerable": true,
+    "source": "04_test_automation.txt"
+  },
+  {
+    "question": "Who won the 2040 football world cup?",
+    "answerable": false,
+    "source": null
+  },
+  {
+    "question": "What is the exact population of Mars City?",
+    "answerable": false,
+    "source": null
+  },
+  {
+    "question": "What was the weather on Jupiter yesterday?",
+    "answerable": false,
+    "source": null
+  }
+]

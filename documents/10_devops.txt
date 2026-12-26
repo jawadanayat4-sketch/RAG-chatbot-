@@ -1,0 +1,2 @@
+DevOps and Continuous Integration
+DevOps encourages collaboration between software development and IT operations. Continuous integration is the practice of frequently integrating code changes and automatically running checks such as builds and tests. Automated pipelines provide quick feedback about defects. Reliable delivery also benefits from monitoring, repeatable deployment, configuration management, and small changes.

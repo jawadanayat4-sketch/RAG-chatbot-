@@ -1,0 +1,2 @@
+Software Engineering
+Software engineering is a systematic, disciplined approach to developing, operating, and maintaining software. It applies engineering principles across the software life cycle. Common activities include requirements analysis, design, implementation, testing, deployment, and maintenance. The goal is to build software that meets user needs while managing quality, cost, and schedule.

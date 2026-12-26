@@ -1,0 +1,2 @@
+Requirements Engineering
+Requirements describe services a system should provide and constraints under which it operates. Functional requirements specify system behaviour or features. Non-functional requirements describe qualities such as performance, security, usability, and reliability. Requirements analysis identifies stakeholder needs, resolves conflicts, checks feasibility, and documents agreed requirements. Clear requirements make design and testing more effective.

@@ -1,0 +1,2 @@
+Software Testing
+Software testing evaluates software to find defects and provide information about quality. Unit testing checks a small component in isolation. Integration testing checks interactions between components. System testing evaluates the complete integrated system. Regression testing reruns relevant tests after a change to detect unintended effects on previously working behaviour. Testing can show the presence of defects, not prove their total absence.

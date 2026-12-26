@@ -1,0 +1,2 @@
+Retrieval-Augmented Generation
+Retrieval-Augmented Generation, or RAG, combines information retrieval with language generation. A RAG system first splits source documents into chunks, converts chunks into embeddings, and retrieves relevant chunks for a question. It then places the question and retrieved passages into a prompt for a language model. Grounded answering instructs the model to answer only from the supplied passages and to say it does not know when evidence is missing.

@@ -1,0 +1,2 @@
+Mutation Testing
+Mutation testing evaluates the strength of a test suite by making small deliberate changes to program code. Each changed program is a mutant. A mutant is killed when at least one test fails because of the change. A surviving mutant indicates that the tests did not detect the mutation, unless the mutant is equivalent to the original program. Mutation score is killed mutants divided by all non-equivalent mutants, multiplied by 100. Equivalent mutants must be justified.
